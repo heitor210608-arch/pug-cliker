@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pug Clicker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Pug Clicker</h1>
+        <p>Clique no pug para conseguir petiscos e comprar melhorias</p>
+        <nav>
+            <a href="#area-jogo">Jogar</a>
+            <a href="#loja">Loja</a>
+            <a href="#perfil">Batizar Pug</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="area-jogo" class="cartao">
+            <h2 id="nome-pug">Pug Tobias</h2>
+            <p class="placar"><span id="qtd-petiscos">0</span> petiscos</p>
+            <p class="info-extra">Por clique: <span id="por-clique">1</span> | Por segundo: <span id="por-segundo">0</span></p>
+
+            <button id="btn-pug" type="button">
+                <img src="img/pug.png" alt="Imagem de um cachorro pug">
+            </button>
+        </section>
+
+        <section id="loja" class="cartao">
+            <h2>Loja de Upgrades</h2>
+
+            <article class="item-loja">
+                <div>
+                    <h3>Ração Premium</h3>
+                    <p>+1 petisco por clique (Possui: <span id="qtd-racao">0</span>)</p>
+                </div>
+                <button id="btn-racao" type="button">Comprar (<span id="custo-racao">15</span>)</button>
+            </article>
+
+            <article class="item-loja">
+                <div>
+                    <h3>Bolinha de Tênis</h3>
+                    <p>+2 petiscos por segundo (Possui: <span id="qtd-bolinha">0</span>)</p>
+                </div>
+                <button id="btn-bolinha" type="button">Comprar (<span id="custo-bolinha">50</span>)</button>
+            </article>
+
+            <article class="item-loja">
+                <div>
+                    <h3>Caminha Macia</h3>
+                    <p>+8 petiscos por segundo (Possui: <span id="qtd-caminha">0</span>)</p>
+                </div>
+                <button id="btn-caminha" type="button">Comprar (<span id="custo-caminha">200</span>)</button>
+            </article>
+        </section>
+
+        <section id="perfil" class="cartao">
+            <h2>Batizar o Pug</h2>
+            <form id="form-pug">
+                <label for="input-nome">Escolha um novo nome:</label>
+                <div class="linha-form">
+                    <input type="text" id="input-nome" placeholder="Ex: Bartolomeu">
+                    <button type="submit">Salvar</button>
+                </div>
+                <p id="mensagem-erro" class="erro"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido por Heitor - Ciência da Computação (UNAMA Parque Shopping)</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
